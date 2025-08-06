@@ -7,6 +7,17 @@ main_menu = """
 4. Exit
 """
 
+user_menu = """
+1. Show products
+2. Messages
+3. Logout
+"""
+
+message_menu = """
+1. Send message
+2. Back
+"""
+
 
 def get_user_option(menu: str, max_option: int):
     while True:
